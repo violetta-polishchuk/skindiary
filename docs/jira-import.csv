@@ -1,0 +1,91 @@
+Summary,Issue Type,Priority,Story Points,Labels,Description
+Register with my email and a password,Story,Highest,3,Accounts,"As a new user, I want to register with my email and a password, so that I can keep my own private skincare diary.
+
+Acceptance criteria:
+Given I am not registered
+When I submit a valid email and a password of at least 8 characters
+Then my account is created and I can log in"
+Log in with my email and password,Story,Highest,3,Accounts,"As a registered user, I want to log in with my email and password, so that only I can see and change my diary.
+
+Acceptance criteria:
+Given I have an account
+When I enter my email and correct password
+Then I receive an access token and see my dashboard"
+"Add a product to my shelf (name, brand, type, date opened, months it lasts after opening)",Story,Highest,3,Product-Shelf,"As a user, I want to add a product to my shelf (name, brand, type, date opened, months it lasts after opening), so that I have all my skincare products in one place.
+
+Acceptance criteria:
+Given I am logged in
+When I add 'Gentle Cleanser', type 'cleanser', opened 01.12.2026, lasts 12 months
+Then the product appears on my shelf with its expiry date 01.12.2027"
+Edit or remove a product from my shelf,Story,High,2,Product-Shelf,"As a user, I want to edit or remove a product from my shelf, so that my shelf shows only what I really use.
+
+Acceptance criteria:
+Given a product is on my shelf
+When I change its opened date or delete it
+Then the shelf shows the updated data or no longer shows the product"
+See a warning when a product is about to expire,Story,High,3,Product-Shelf,"As a user, I want to see a warning when a product is about to expire, so that I do not put expired products on my skin.
+
+Acceptance criteria:
+Given a product expires in less than 30 days
+When I open my shelf
+Then the product is marked 'Expires soon', and products past the date are marked 'Expired'"
+Create a morning and an evening routine as an ordered list of products,Story,Highest,5,Routines,"As a user, I want to create a morning and an evening routine as an ordered list of products, so that I know exactly what to apply and in which order.
+
+Acceptance criteria:
+Given I have at least 3 products on my shelf
+When I create an evening routine: cleanser, serum, moisturizer
+Then the routine is saved with the steps in that order"
+Be warned when my routine contains products that should not be used together,Story,Medium,5,Routines,"As a user, I want to be warned when my routine contains products that should not be used together, so that I do not irritate my skin.
+
+Acceptance criteria:
+Given my evening routine already contains a product with retinol
+When I add a product with an exfoliating acid (AHA/BHA) to the same routine
+Then the system shows a warning about the conflict but still lets me save"
+Mark my morning or evening routine as done for today,Story,High,2,Routines,"As a user, I want to mark my morning or evening routine as done for today, so that I can track how regular I am.
+
+Acceptance criteria:
+Given I have a morning routine
+When I press 'Done' on it today
+Then today is marked as completed for the morning routine"
+See my streak of days in a row with completed routines,Story,Medium,3,Routines,"As a user, I want to see my streak of days in a row with completed routines, so that I stay motivated.
+
+Acceptance criteria:
+Given I completed my evening routine on each of the last 5 days
+When I open my dashboard
+Then I see 'Evening streak: 5 days'"
+"Write a daily skin log with a rating from 1 to 5, tags (dry, oily, breakout, redness) and a note",Story,Highest,3,Skin-Log,"As a user, I want to write a daily skin log with a rating from 1 to 5, tags (dry, oily, breakout, redness) and a note, so that I can notice what makes my skin better or worse.
+
+Acceptance criteria:
+Given I am logged in
+When I save today's log with rating 3, tag 'breakout' and a note
+Then the log is saved for today and I can edit it until midnight"
+See a calendar of my past logs and completed routines,Story,Medium,5,Skin-Log,"As a user, I want to see a calendar of my past logs and completed routines, so that I can look back at how my skin changed.
+
+Acceptance criteria:
+Given I have logs for the last 2 weeks
+When I open the calendar view
+Then each day shows its rating and whether routines were done"
+Mark how a product works for me (works well / no effect / breaks me out),Story,Medium,2,Product-Shelf,"As a user, I want to mark how a product works for me (works well / no effect / breaks me out), so that I remember which products to buy again and which to avoid.
+
+Acceptance criteria:
+Given a product is on my shelf
+When I mark it as 'breaks me out'
+Then the product shows a red label and appears in my 'Avoid' list"
+Manage a shared catalog of products with their key ingredients,Story,High,3,Product-Catalog,"As an admin, I want to manage a shared catalog of products with their key ingredients, so that users can add products quickly and conflict warnings have data to work with.
+
+Acceptance criteria:
+Given I am logged in as admin
+When I add a product with the ingredient 'retinol'
+Then the product appears in the catalog and is used in conflict checks"
+Search the catalog and add a product to my shelf from it,Story,Medium,3,Product-Catalog,"As a user, I want to search the catalog and add a product to my shelf from it, so that I do not have to type all the details myself.
+
+Acceptance criteria:
+Given the catalog contains 'Hydrating Toner'
+When I search 'toner' and press 'Add to my shelf'
+Then the product is added to my shelf and I only enter the date opened"
+Set a reminder time for my morning and evening routine,Story,Low,5,Reminders,"As a user, I want to set a reminder time for my morning and evening routine, so that I do not forget my skincare.
+
+Acceptance criteria:
+Given I set the evening reminder to 21:30
+When it is 21:30 and I have not marked the evening routine as done
+Then I receive a reminder notification"

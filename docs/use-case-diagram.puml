@@ -1,0 +1,47 @@
+@startuml SkinDiary_UseCases
+' SkinDiary – UML Use Case Diagram
+left to right direction
+skinparam packageStyle rectangle
+
+actor "User" as US
+actor "Admin" as AD
+actor "Reminder Service" as RS <<system>>
+
+rectangle "SkinDiary System" {
+  usecase "Register" as R
+  usecase "Log in" as L
+  usecase "Manage my product shelf" as P
+  usecase "Calculate expiry date" as PE
+  usecase "Add product from catalog" as PC
+  usecase "Build morning / evening routine" as RT
+  usecase "Check ingredient conflicts" as RC
+  usecase "Mark routine as done" as MD
+  usecase "Update streak" as ST
+  usecase "Write daily skin log" as SL
+  usecase "View calendar history" as CV
+  usecase "Rate product effect" as RP
+  usecase "Set reminder time" as SR
+  usecase "Send routine reminder" as SN
+  usecase "Manage product catalog" as CM
+}
+
+US --> R
+US --> L
+US --> P
+US --> RT
+US --> MD
+US --> SL
+US --> CV
+US --> RP
+US --> SR
+
+AD --> L
+AD --> CM
+
+SN <-- RS
+
+P .> PE : <<include>>
+RT .> RC : <<include>>
+MD .> ST : <<include>>
+PC .> P : <<extend>>
+@enduml
