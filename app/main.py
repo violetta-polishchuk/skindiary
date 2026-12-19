@@ -2,11 +2,15 @@
 
 from fastapi import FastAPI
 
+from app.routers import auth
+
 app = FastAPI(
     title="SkinDiary API",
     description="Personal skincare diary: product shelf, routines and daily skin log.",
     version="0.1.0",
 )
+
+app.include_router(auth.router)
 
 
 @app.get("/health", tags=["System"])
