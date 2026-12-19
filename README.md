@@ -8,7 +8,7 @@ Software Engineering project (Computer Science, AHE Łódź) by **Violetta Polis
 
 ## Project management
 
-- **Jira board:** https://violettapolishchukstudy.atlassian.net/jira/software/projects/SD/boards/1/backlog
+- **Jira board:** https://violettapolishchukstudy.atlassian.net/jira/software/projects/SD/boards/1/backlog (private – snapshot: [docs/jira-board.md](docs/jira-board.md))
 - **User stories (BDD):** [docs/user-stories.md](docs/user-stories.md)
 - **UML Use Case diagram:** [docs/use-case-diagram.png](docs/use-case-diagram.png) (source: [docs/use-case-diagram.puml](docs/use-case-diagram.puml))
 - **Use Case specifications (3 critical use cases):** [docs/use-case-specifications.md](docs/use-case-specifications.md)
