@@ -1,0 +1,15 @@
+"""SkinDiary API entry point. Run with: uvicorn app.main:app --reload"""
+
+from fastapi import FastAPI
+
+app = FastAPI(
+    title="SkinDiary API",
+    description="Personal skincare diary: product shelf, routines and daily skin log.",
+    version="0.1.0",
+)
+
+
+@app.get("/health", tags=["System"])
+def health():
+    """Simple check that the API is running."""
+    return {"status": "ok"}
