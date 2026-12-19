@@ -11,6 +11,9 @@ Software Engineering project (Computer Science, AHE Łódź) by **Violetta Polis
 - **Jira board:** https://violettapolishchukstudy.atlassian.net/jira/software/projects/SD/boards/1/backlog
 - **User stories (BDD):** [docs/user-stories.md](docs/user-stories.md)
 - **UML Use Case diagram:** [docs/use-case-diagram.png](docs/use-case-diagram.png) (source: [docs/use-case-diagram.puml](docs/use-case-diagram.puml))
+- **Use Case specifications (3 critical use cases):** [docs/use-case-specifications.md](docs/use-case-specifications.md)
+- **Database ERD:** [docs/erd.md](docs/erd.md)
+- **OpenAPI specification (exported from Swagger):** [docs/openapi.json](docs/openapi.json)
 - Every commit message starts with the Jira issue key, e.g. `SD-3: add product to shelf`.
 
 ## Tech stack
